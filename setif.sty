@@ -1,0 +1,39 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{header}[2026/12/10 Cabeçalho SETIF/IFPR]
+
+\RequirePackage{graphicx}
+\RequirePackage{eso-pic}
+
+% Cabeçalho de todas as páginas (inclusive a primeira, que o sbc-template
+% força para \thispagestyle{empty}): logo do IFPR à direita, logo da SETIF à
+% esquerda e texto do evento ao centro.
+% Usamos eso-pic para posicionar os elementos de forma absoluta na página,
+% sem respeitar as margens de texto.
+\AddToShipoutPictureBG{%
+  \AtPageUpperLeft{%
+    \makebox[\paperwidth][r]{%
+      \raisebox{-1.5cm}{\includegraphics[height=1.2cm]{logo-ifpr.png}}\hspace{0.3cm}%
+    }%
+  }%
+  \AtPageUpperLeft{%
+    \hspace{0.3cm}\raisebox{-1.5cm}{\includegraphics[height=1.2cm]{logo-setif.png}}%
+  }%
+  \AtPageUpperLeft{%
+    \hspace*{4.5cm}%
+    \raisebox{-0.9cm}{%
+      \parbox[t]{12cm}{\centering\footnotesize
+        2026 SETIF -- XIII Semana de Tecnologia da Informação -- ISSN 2526-1924\\Instituto Federal do Paraná (IFPR) -- Campus Paranavaí
+      }%
+    }%
+  }%
+}
+
+% Comando para inserir a nota de rodapé na folha de rosto.
+\let\svthefootnote\thefootnote
+\newcommand\freefootnote[1]{%
+  \let\thefootnote\relax%
+  \footnotetext{#1}%
+  \let\thefootnote\svthefootnote%
+}
+
+\endinput

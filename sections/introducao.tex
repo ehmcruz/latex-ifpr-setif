@@ -1,8 +1,13 @@
 \section{Introdução}
 
+*** REMOVER OS BLOCOS DE ABSTRACT E RESUMO SE ESTIVER ENVIANDO UM ARTIGO NA MODALIDADE DE RESUMO ***
+
 Este trabalho apresenta uma discussão introdutória sobre o tema abordado, contextualizando sua relevância acadêmica e profissional. A partir da identificação do problema e da delimitação do objeto de estudo, são apresentados os objetivos e a justificativa que orientam a pesquisa. Ao longo do texto, busca-se analisar os principais conceitos e resultados relacionados ao assunto, contribuindo para uma compreensão mais ampla e fundamentada do tema. Exemplo de referência~\cite{knuth:84}.
 
-Todas as figuras e tabelas devem ser referenciadas no texto, como exemplo a Figura~\ref{fig:exampleFig1}.
+A ORGANIZAÇÃO DAS SEÇÕES AQUI APRESENTADAS SÃO APENAS UM EXEMPLO.
+OS AUTORES SÃO LIVRES PARA ORGANIZAR O TRABALHO, DESDE QUE HAJA COERÊNCIA.
+
+Todas as figuras e tabelas devem ser referenciadas no texto, como exemplo as Figuras~\ref{fig:exampleFig1}, \ref{fig:arvore:1} e \ref{fig:arvore:2}.
 
 \begin{figure}[ht]
 	\centering
@@ -11,5 +16,19 @@ Todas as figuras e tabelas devem ser referenciadas no texto, como exemplo a Figu
 	\label{fig:exampleFig1}
 \end{figure}
 
-A ORGANIZAÇÃO DAS SEÇÕES ABAIXO SÃO APENAS UM EXEMPLO.
-OS AUTORES SÃO LIVRES PARA ORGANIZAR O TRABALHO, DESDE QUE HAJA COERÊNCIA.
+\begin{figure}[htbp]
+	\begin{subfigure}[b]{0.48\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]{figures/fig1.jpg}
+		\caption{Primeira imagem.}
+		\label{fig:arvore:1}
+	\end{subfigure}\hfill
+	\begin{subfigure}[b]{0.48\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]{figures/fig1.jpg}
+		\caption{Segunda imagem.}
+		\label{fig:arvore:2}
+	\end{subfigure}
+	\caption{Exemplo de duas imagens lado a lado.}
+	\label{fig:arvores}
+\end{figure}

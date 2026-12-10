@@ -1,42 +1,33 @@
 \documentclass[12pt]{article}
 
 \usepackage{sbc-template}
+\usepackage{setif}
 \usepackage{graphicx,url}
+\usepackage{tabularx}
 \usepackage[utf8]{inputenc}
 \usepackage[brazil]{babel}
+\usepackage{subcaption}
+\usepackage{booktabs}
 %\usepackage[latin1]{inputenc}
 
-     
 \sloppy
 
-\title{Instructions for Authors of SBC Conferences\\ Papers and Abstracts}
+\title{Modelo de artigo para a SETIF\\Artigos completos e Resumos}
 
-\author{Luciana P. Nedel\inst{1}, Rafael H. Bordini\inst{2}, Flávio Rech
-  Wagner\inst{1}, Jomi F. Hübner\inst{3} }
+\author{Ada Lovelace\inst{1}, Albert Einstein\inst{2}, Marie Curie\inst{1},
+  Alan Turing\inst{1} }
 
 
-\address{Instituto de Informática -- Universidade Federal do Rio Grande do Sul
-  (UFRGS)\\
-  Caixa Postal 15.064 -- 91.501-970 -- Porto Alegre -- RS -- Brazil
+\address{Campus Paranavaí -- Instituto Federal do Paraná (IFPR)\\
+  Paranavaí -- PR -- Brasil
 \nextinstitute
-  Department of Computer Science -- University of Durham\\
-  Durham, U.K.
-\nextinstitute
-  Departamento de Sistemas e Computação\\
-  Universidade Regional de Blumenal (FURB) -- Blumenau, SC -- Brazil
-  \email{\{nedel,flavio\}@inf.ufrgs.br, R.Bordini@durham.ac.uk,
-  jomi@inf.furb.br}
+  Departamento de Informática -- Universidade Estadual de Maringá (UEM)\\
+  Maringá -- PR -- Brasil
+  \email{\{ada.lovelace, marie.curie, alan.turing\}@ifpr.edu.br}
+  \email{albert.einstein@uem.br}
 }
 
-% Comando para inserir a nota de rodapé na folha de rosto.
-\let\svthefootnote\thefootnote
-\newcommand\freefootnote[1]{%
-  \let\thefootnote\relax%
-  \footnotetext{#1}%
-  \let\thefootnote\svthefootnote%
-}
-
-\begin{document} 
+\begin{document}
 
 \maketitle
 
@@ -47,6 +38,7 @@
 \input{sections/introducao}
 \input{sections/fundamentacao}
 \input{sections/bibliografia}
+\input{sections/metodologia}
 \input{sections/resultados}
 \input{sections/conclusoes}
 
