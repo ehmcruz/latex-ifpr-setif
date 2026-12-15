@@ -12,3 +12,17 @@ bibtex   main
 pdflatex main
 pdflatex main
 ```
+
+## Removendo a estampa da SETIF para TCCs
+
+Para os TCCs dos cursos da área de informática do IFPR Campus Paranavaí que utilizam o modelo SBC, basta comentar ou remover as seguintes linhas do arquivo `main.tex`:
+
+```tex
+\usepackage{setif}
+```
+
+```tex
+\freefootnote{Inserir aqui as agências de fomento, se houver.}
+```
+
+**Opcional:** Você também pode remover os arquivos `logo-ifpr.png`, `logo-setif.png` e `setif.sty`.
